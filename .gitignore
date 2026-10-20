@@ -3,3 +3,9 @@
 .DS_Store
 Thumbs.db
 *.tmp
+
+# Arquivos locais e credenciais (nao publicar segredos)
+.env
+*.local.h
+__pycache__/
+*.pyc
